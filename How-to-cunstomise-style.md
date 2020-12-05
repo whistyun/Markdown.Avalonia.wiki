@@ -28,7 +28,18 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 </md:MarkdownScrollViewer>
 ```
 
+## Pages by elements
+
+* [Header](How-to-cunstomise-style-Headers.md)
+* Paragaph
+* List
+* Table
+* Image
+* Blockquote
+* Note
+
 ## Simple way to check style
 
 If you use visualstudio, [AvaloniaforVisualStudio](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) show you effect of style.
 
+![vs](img/ViewOnVisualStudio.png)
