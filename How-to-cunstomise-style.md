@@ -30,7 +30,7 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 
 ## Pages by elements
 
-* [Header](How-to-cunstomise-style-Headers.md)
+* [Header](How-to-cunstomise-style-Headers)
 * Paragaph
 * List
 * Table
