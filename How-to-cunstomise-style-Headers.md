@@ -5,7 +5,7 @@ All Headers are created as CTextBlock which has 'Header*' class.
 ## Example
 
 ### style 
-```xaml
+```xml
 <Style Selector="ctxt|CTextBlock.Heading1">
     <Setter Property="FontSize" Value="15"/>
     <Setter Property="Foreground" Value="Red"/>

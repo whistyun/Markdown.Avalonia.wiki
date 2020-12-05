@@ -2,7 +2,7 @@ Markdown.Avalonia enable apply style to elements rendered in markdown.
 You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 
 ## Sample
-``` xaml
+``` xml
 <md:MarkdownScrollViewer>
     <md:MarkdownScrollViewer.Styles>
         <Style Selector="ctxt|CTextBlock.Heading1">
