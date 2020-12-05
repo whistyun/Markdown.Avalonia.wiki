@@ -37,8 +37,8 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 * Paragaph
 * [List](How-to-customise-style-List)
 * [Table](How-to-customise-style-Table)
-* Image
-* Blockquote
+* [Image](How-to-customise-style-Image)
+* [Blockquote](How-to-customise-style-Blockquote)
 * Note
 
 ## Simple way to check style

@@ -4,7 +4,7 @@ All Headers are created as CTextBlock which has 'Header*' class.
 
 ## Example
 
-### style 
+### Style 
 ```xml
 <!--
     xmlns:ctxt="clr-namespace:ColorTextBlock.Avalonia;assembly=ColorTextBlock.Avalonia"
@@ -36,7 +36,7 @@ All Headers are created as CTextBlock which has 'Header*' class.
 </Style>
 ```
 
-### markdown
+### Markdown
 
 ```md
 # Heading1
@@ -47,6 +47,17 @@ All Headers are created as CTextBlock which has 'Header*' class.
 ###### Heading6
 ```
 
-### view
+### View
 
 ![view](img/HeadingView.png)
+
+
+## Support Styles
+
+* Background
+* FontFamily
+* FontSize
+* FontStyle
+* FontWeight
+* Foreground
+* TextAlignment
