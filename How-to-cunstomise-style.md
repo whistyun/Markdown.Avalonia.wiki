@@ -1,0 +1,34 @@
+# How to cunstomise style
+
+Markdown.Avalonia enable apply style to elements rendered in markdown.
+You can set style to ``MarkdownScrollViewer.Styles`` to change it.
+
+## Sample
+``` xaml
+<md:MarkdownScrollViewer>
+    <md:MarkdownScrollViewer.Styles>
+        <Style Selector="ctxt|CTextBlock.Heading1">
+            <Setter Property="Foreground" Value="AliceBlue"/>
+            <Setter Property="Background" Value="DarkBlue"/>
+        </Style>
+
+        <Style Selector=".Blockquote ctxt|CTextBlock.Heading1">
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+    </md:MarkdownScrollViewer.Styles>
+
+    # Heading1
+
+    ## Heading2
+
+    The quick brown fox jumps over the lazy dog.
+
+    > #blockquote
+    > p>. and enhance syntax
+</md:MarkdownScrollViewer>
+```
+
+## Simple way to check style
+
+If you use visualstudio, [AvaloniaforVisualStudio](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) show you effect of style.
+
