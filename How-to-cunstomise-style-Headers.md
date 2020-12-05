@@ -6,6 +6,10 @@ All Headers are created as CTextBlock which has 'Header*' class.
 
 ### style 
 ```xml
+<!--
+    xmlns:ctxt="clr-namespace:ColorTextBlock.Avalonia;assembly=ColorTextBlock.Avalonia"
+-->
+
 <Style Selector="ctxt|CTextBlock.Heading1">
     <Setter Property="FontSize" Value="15"/>
     <Setter Property="Foreground" Value="Red"/>

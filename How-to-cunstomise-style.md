@@ -3,6 +3,11 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 
 ## Sample
 ``` xml
+<!--
+    xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
+    xmlns:ctxt="clr-namespace:ColorTextBlock.Avalonia;assembly=ColorTextBlock.Avalonia"
+-->
+
 <md:MarkdownScrollViewer>
     <md:MarkdownScrollViewer.Styles>
         <Style Selector="ctxt|CTextBlock.Heading1">
