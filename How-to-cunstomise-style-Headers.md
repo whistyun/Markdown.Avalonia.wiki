@@ -1,5 +1,3 @@
-# How to cunstomise style - Header
-
 ## Abstract
 
 All Headers are created as CTextBlock which has 'Header*' class.

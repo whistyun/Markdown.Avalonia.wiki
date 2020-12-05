@@ -1,5 +1,3 @@
-# How to cunstomise style
-
 Markdown.Avalonia enable apply style to elements rendered in markdown.
 You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 
