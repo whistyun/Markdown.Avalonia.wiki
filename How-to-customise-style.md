@@ -40,7 +40,7 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 * [Image](How-to-customise-style-Image)
 * [Blockquote](How-to-customise-style-Blockquote)
 * Note
-
+* [Horizontal Rules](How-to-customise-style-HorizontalRules)
 ## Simple way to check style
 
 If you use visualstudio, [AvaloniaforVisualStudio](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) show you effect of style.
