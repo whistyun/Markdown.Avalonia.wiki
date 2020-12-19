@@ -34,13 +34,14 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 ## Pages by elements
 
 * [Header](How-to-customise-style-Headers)
-* Paragaph
+* [Hyperlink](How-to-customise-style-Hyperlink)
 * [List](How-to-customise-style-List)
 * [Table](How-to-customise-style-Table)
 * [Image](How-to-customise-style-Image)
 * [Blockquote](How-to-customise-style-Blockquote)
 * Note
 * [Horizontal Rules](How-to-customise-style-HorizontalRules)
+
 ## Simple way to check style
 
 If you use visualstudio, [AvaloniaforVisualStudio](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) show you effect of style.
