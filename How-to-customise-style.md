@@ -33,14 +33,15 @@ You can set style to ``MarkdownScrollViewer.Styles`` to change it.
 
 ## Pages by elements
 
-* [Header](How-to-customise-style-Headers)
-* [Hyperlink](How-to-customise-style-Hyperlink)
-* [List](How-to-customise-style-List)
-* [Table](How-to-customise-style-Table)
-* [Image](How-to-customise-style-Image)
 * [Blockquote](How-to-customise-style-Blockquote)
-* Note
+* [Code](How-to-customise-style-Code)
+* [Header](How-to-customise-style-Headers)
 * [Horizontal Rules](How-to-customise-style-HorizontalRules)
+* [Hyperlink](How-to-customise-style-Hyperlink)
+* [Image](How-to-customise-style-Image)
+* [List](How-to-customise-style-List)
+* Note
+* [Table](How-to-customise-style-Table)
 
 ## Simple way to check style
 
