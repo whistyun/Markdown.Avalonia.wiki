@@ -1,5 +1,38 @@
 
-Markdown.Avalonia supports two method to render markdown.
+Markdown.Avalonia supports three methods to render markdown.
+
+1. [Load .md from AvaloniaResource](#Load-.md-from-AvaloniaResource)
+2. [Write markdown in xaml](#Write-markdown-in-xaml)
+3. [With binding](#With-binding)
+
+## Load .md from AvaloniaResource
+
+`MarkdownScrollViewer.Source` accept url.
+if you set avares, http or file to this property.
+MarkdownScrollViewer reference it and render it.
+
+### Sample
+
+**.csproj**
+```xml
+...
+<ItemGroup>
+  <AvaloniaResource Include="MdTxt\Test.md" />
+</ItemGroup>
+...
+```
+**.axaml**
+```xml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
+             x:Class="HowToUse.WriteMarkdownInXaml">
+
+  <md:MarkdownScrollViewer
+      Source="avares://YourAssemblyName/MdTxt/Test.md"/>
+
+</UserControl>
+```
 
 ## Write markdown in xaml
 

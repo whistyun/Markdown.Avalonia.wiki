@@ -1,5 +1,5 @@
 * [How to use it?](How-to-use)
-* [Enhance syntax](How-to-use-Enhanched-syntax)
+* [Enhanced markdown syntax](How-to-use-Enhanched-syntax)
 * [How to customise style?](How-to-customise-style)
     * [Blockquote](How-to-customise-style-Blockquote)
     * [Code](How-to-customise-style-Code)
@@ -9,4 +9,9 @@
     * [Image](How-to-customise-style-Image)
     * [List](How-to-customise-style-List)
     * [Table](How-to-customise-style-Table)
-* [Customise bitmaploader and clickaction](How-to-customise-loder)
+
+* Image Loading
+    * [Image loading priority](Image-loading-priority)
+    * [Customise bitmaploader](How-to-customise-loder)
+
+* [Customise linkaction](How-to-customise-linkaction)
