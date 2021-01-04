@@ -1,4 +1,4 @@
-## Text decolation
+## Text decolation (Include proprietary adaptations)
 
 Markdown.Avalonia support italic, bold, strikethrough, underline, and color text.
 
@@ -7,20 +7,20 @@ Below table shows each idioms.
 ### Example
 
 ```txt
-|name          |format                      |
-|--------------|----------------------------|
-|italic        | *italic*                   |
-|bold          | **bold**                   |
-|bold-italic   | ***bold-italic***          |
-|strikethrough | ~~strikethrough~~          |
-|underline     | __underline__              |
-|color-text(1) | %{color:red}colortext%     |
-|color-text(2) | %{color:#00FF00}colortext% |
-
+|Name          |Type       |Format                      |
+|--------------|-----------|----------------------------|
+|italic        |Standard   | *italic*                   |
+|bold          |Standard   | **bold**                   |
+|bold-italic   |Standard   | ***bold-italic***          |
+|strikethrough |Standard   | ~~strikethrough~~          |
+|underline     |Proprietary| __underline__              |
+|color-text(1) |Proprietary| %{color:red}colortext%     |
+|color-text(2) |Proprietary| %{color:#00FF00}colortext% |
 ```
 ![text_deco](img/text_deco.png)
 
-## Text alignment
+
+## Text alignment (Proprietary adaptations)
 
 Markdown.Avalonia support text-alignment. It is base on textile.
 
@@ -40,29 +40,30 @@ p=>. inner paragraph is ignored.
 ![text_alignment](img/text_alignment.png)
 
 
-## list
+## List
 ```txt
-#### alphabet-ol [original enhance]
+#### alphabet-ol (Proprietary adaptations)
 a. one
 b. two
 
-#### alphabet-ol [original enhance]
+#### alphabet-ol (Proprietary adaptations)
 A. one
 B. two
 
-#### roman-ol [original enhance]
+#### roman-ol (Proprietary adaptations)
 i, one
 ii, two
 
-#### roman-ol [original enhance]
+#### roman-ol (Proprietary adaptations)
 I, one
 II, two
 ```
 ![list](img/list.png)
 
+
 ## Table 
 
-### linebreak
+### linebreak (Proprietary adaptations)
 
 Markdown.Avalonia treats '\n' which is contained in the cell of tables as linebreak.
 If you don't want it, use escape sequence.
@@ -76,7 +77,7 @@ If you don't want it, use escape sequence.
 ```
 ![view1](img/generated_table.linebreak.png)
 
-### colspan or rowspan
+### colspan or rowspan (Proprietary adaptations)
 
 Markdown.Avalonia extends table format to explain colspan and rowspan. Its format is Influenced by textile.
 
@@ -115,3 +116,35 @@ If you don't want to parse, type space after pipe(|).
 ```
 
 ![view2](img/generated_table.nospan.png)
+
+
+## Horizontal rule (Proprietary adaptations)
+
+Markdown.Avalonia provide four type rules (`---`, `===`, `***` and `___`).
+`---`, `***` and `___` are provided with standard. 
+However Markdown.Avalonia render theirs with different looks.
+
+```txt
+single line
+ ---
+two lines
+ ===
+bold line
+ ***
+bold with single
+___
+```
+
+![](img/generated_horizontalrule.png)
+
+
+## Note (Proprietary adaptations)
+
+```txt
+< notetext >
+
+some text
+
+<p>. notetext
+```
+![](img/generated_note.png)
