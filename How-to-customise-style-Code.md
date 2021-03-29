@@ -5,6 +5,15 @@ For now code block is displaied by `TextBlock.CodeBlock`.
 
 ![](img/code-structure.png)
 
+### v0.10.2 or later
+
+Markdown.Avalonia uses [AvaloniaEdit](https://github.com/AvaloniaUI/AvaloniaEdit) when the language to be used for syntax highlighting is defined.
+
+`AvaloniaEdit.TextEditor` is used insted of `TextBlock.CodeBlock`.
+
+![](img/code-structure-above.0.10.2.png)
+
+
 ## Example
 
 ### style 
