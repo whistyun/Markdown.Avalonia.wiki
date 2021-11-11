@@ -148,3 +148,49 @@ some text
 <p>. notetext
 ```
 ![](img/generated_note.png)
+
+
+## ContainerBlock
+
+This is partial support of https://talk.commonmark.org/t/generic-directives-plugins-syntax/444.
+This feature allows to expand markdown functionality with pluggable content handling.
+
+### markdown syntax
+
+```md
+::: plugin_name
+some lines
+:::
+```
+
+### How to include one plugin.
+
+```xml
+<reactiveUi:ReactiveUserControl.Resources>
+    <markdownEx:MyBlockHandler x:Key="myBlockHandler"/>
+</reactiveUi:ReactiveUserControl.Resources>
+<md:MarkdownScrollViewer>
+    <md:MarkdownScrollViewer.Engine>
+        <md:Markdown
+                ContainerBlockBlockHandler="{StaticResource myBlockHandler}"/>
+    </md:MarkdownScrollViewer.Engine>
+</md:MarkdownScrollViewer>
+```
+
+### How to include more plugins.
+
+```xml
+<md:MarkdownScrollViewer>
+    <md:MarkdownScrollViewer.Engine>
+        <md:Markdown>
+            <md:Markdown.ContainerBlockHandler>
+                <md:ContainerSwitch>
+                    <markdownEx:MyBlockHandler1 x:Key="plugin_name1"/>
+                    <markdownEx:MyBlockHandler2 x:Key="plugin_name2"/>
+                    <markdownEx:MyBlockHandler3 x:Key="plugin_name3"/>
+                </md:ContainerSwitch>
+            </md:Markdown.ContainerBlockHandler>
+        </md:Markdown>
+    </md:MarkdownScrollViewer.Engine>
+</md:MarkdownScrollViewer>
+```
