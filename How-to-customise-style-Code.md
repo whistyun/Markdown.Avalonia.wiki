@@ -58,7 +58,7 @@ If you don't want the `AvaloniaEdit.TextEditor` dependency, use [Markdown.Avalon
 inline code: `this is inline.`
 
 ```
-#include &lt;stdio.h&gt;
+#include <stdio.h>
 int main()
 {
     // printf() displays the string inside quotation
@@ -69,7 +69,7 @@ int main()
 ---
 
 ```c
-#include &lt;stdio.h&gt;
+#include <stdio.h>
 int main()
 {
     // printf() displays the string inside quotation
