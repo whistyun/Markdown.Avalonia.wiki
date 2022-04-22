@@ -7,32 +7,19 @@ For now code block is displaied by `TextBlock.CodeBlock`.
 
 ### v0.10.2 or later
 
-Markdown.Avalonia uses [AvaloniaEdit](https://github.com/AvaloniaUI/AvaloniaEdit) when the language to be used for syntax highlighting is defined.
+Markdown.Avalonia uses [AvaloniaEdit](https://github.com/AvaloniaUI/AvaloniaEdit) when the language to be used for syntax highlighting is defined. 
 
 `AvaloniaEdit.TextEditor` is used insted of `TextBlock.CodeBlock`.
 
 ![](img/code-structure-above.0.10.2.png)
+
+If you don't want the `AvaloniaEdit.TextEditor` dependency, use [Markdown.Avalonia.Tight](https://www.nuget.org/packages/Markdown.Avalonia.Tight) package.
 
 
 ## Example
 
 ### style 
 ```xml
-<Style Selector="Border.CodeBlock">
-    <Style.Setters>
-        <Setter Property="BorderBrush"     Value="Blue"/>
-        <Setter Property="BorderThickness" Value="0,5,0,5"/>
-        <Setter Property="Margin"          Value="5,0,5,0"/>
-        <Setter Property="Background"      Value="LightBlue"/>
-    </Style.Setters>
-</Style>
-<Style Selector="TextBlock.CodeBlock">
-    <Style.Setters>
-        <Setter Property="Foreground"      Value="DarkBlue"/>
-        <Setter Property="FontFamily"      Value="Meiryo"/>
-    </Style.Setters>
-</Style>
-
 <Style Selector="ctxt|CCode">
     <Style.Setters>
         <Setter Property="BorderBrush"         Value="Green"/>
@@ -43,6 +30,26 @@ Markdown.Avalonia uses [AvaloniaEdit](https://github.com/AvaloniaUI/AvaloniaEdit
         <Setter Property="Background"          Value="LightGreen" />
     </Style.Setters>
 </Style>
+
+<Style Selector="Border.CodeBlock">
+    <Style.Setters>
+        <Setter Property="BorderBrush"     Value="Blue"/>
+        <Setter Property="BorderThickness" Value="0,5,0,5"/>
+        <Setter Property="Margin"          Value="5,0,5,0"/>
+        <Setter Property="Background"      Value="LightBlue"/>
+    </Style.Setters>
+</Style>
+
+<Style Selector="TextBlock.CodeBlock">
+    <Style.Setters>
+        <Setter Property="Foreground"      Value="DarkBlue"/>
+        <Setter Property="FontFamily"      Value="Meiryo"/>
+    </Style.Setters>
+</Style>
+
+<Style Selector="avedit|TextEditor">
+    <Setter Property="Background"          Value="Pink" />
+</Style>
 ```
 
 ### markdown
@@ -50,13 +57,24 @@ Markdown.Avalonia uses [AvaloniaEdit](https://github.com/AvaloniaUI/AvaloniaEdit
 ````md
 inline code: `this is inline.`
 
-```c
-#include <stdio.h>
+```
+#include &lt;stdio.h&gt;
 int main()
 {
-   // printf() displays the string inside quotation
-   printf("Hello, World!");
-   return 0;
+    // printf() displays the string inside quotation
+    printf("Hello, World!");
+    return 0;
+}
+```
+---
+
+```c
+#include &lt;stdio.h&gt;
+int main()
+{
+    // printf() displays the string inside quotation
+    printf("Hello, World!");
+    return 0;
 }
 ```
 ````
