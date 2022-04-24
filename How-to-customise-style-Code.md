@@ -20,6 +20,11 @@ If you don't want the `AvaloniaEdit.TextEditor` dependency, use [Markdown.Avalon
 
 ### style 
 ```xml
+<!--
+    xmlns:avedit="https://github.com/avaloniaui/avaloniaedit"
+    xmlns:ctxt="clr-namespace:ColorTextBlock.Avalonia;assembly=ColorTextBlock.Avalonia"
+-->
+
 <Style Selector="ctxt|CCode">
     <Style.Setters>
         <Setter Property="BorderBrush"         Value="Green"/>
