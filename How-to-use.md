@@ -47,7 +47,7 @@ indent-processing-rule is similar to `flexible_heredoc_nowdoc_syntaxes` in PHP7.
              xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
              x:Class="HowToUse.WriteMarkdownInXaml">
 
-  <md:MarkdownScrollViewer>
+  <md:MarkdownScrollViewer xml:space="preserve">
     # Heading1
 
     Hello Markdown.Avalonia!
