@@ -3,6 +3,7 @@
 
 `AvaloniaEdit` only provides the style for `Avalonia.Themes.Simple` for `Avalonia.Themes.Fluent` in preview6.
 If your application doesn't use either, `Markdown.Avalonia` will not be able to add the style.
+This means that the code with syntax highlighting will not be displayed.
 
 * If `App.xaml` allows add `SimpleTheme` or `FluentTheme`, please add it.
 
