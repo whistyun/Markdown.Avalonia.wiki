@@ -20,7 +20,7 @@ If your application doesn't use either, `Markdown.Avalonia` will not be able to 
     </Application.Styles>
   </Application>
   ```
-* [experimental: I don't check if this use is legal] add style to `MarkdownScrollViewer.Styles`
+* **[experimental: I don't check if this use is legal]** add style to `MarkdownScrollViewer.Styles`
 
   **AnyView.xaml**  
   ```xml
