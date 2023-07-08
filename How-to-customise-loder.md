@@ -1,3 +1,8 @@
+> **Warning**  
+> This features is deprecated from 11.0.0-d2.
+> Please see [How-to-customise-imagepath-resolving](How-to-customise-imagepath-resolving) instead.
+
+
 ## Abstract
 
 `Markdown.Avalonia.Markdown` class has `BitmapLoader` property.
