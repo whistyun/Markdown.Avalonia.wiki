@@ -26,7 +26,7 @@ MarkdownScrollViewer reference it and render it.
 ```xml
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
+             xmlns:md="https://github.com/whistyun/Markdown.Avalonia"
              x:Class="HowToUse.WriteMarkdownInXaml">
 
   <md:MarkdownScrollViewer
@@ -45,7 +45,7 @@ indent-processing-rule is similar to `flexible_heredoc_nowdoc_syntaxes` in PHP7.
 ```xml
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
+             xmlns:md="https://github.com/whistyun/Markdown.Avalonia"
              x:Class="HowToUse.WriteMarkdownInXaml">
 
   <md:MarkdownScrollViewer xml:space="preserve">
@@ -81,7 +81,7 @@ MarkdownScrollViewer has `Markdown` property to use binding.
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:HowToUse;assembly=HowToUse"
-             xmlns:md="clr-namespace:Markdown.Avalonia;assembly=Markdown.Avalonia"
+             xmlns:md="https://github.com/whistyun/Markdown.Avalonia"
              x:Class="HowToUse.WriteMarkdownInXaml">
 
   <UserControl.DataContext>
