@@ -4,6 +4,7 @@ Markdown.Avalonia supports three methods to render markdown.
 1. [Load .md from AvaloniaResource](#Load-.md-from-AvaloniaResource)
 2. [Write markdown in xaml](#Write-markdown-in-xaml)
 3. [With binding](#With-binding)
+4. [Setup AvaloniaEdit for syntax hightlighting](Setup-AvaloniaEdit-for-syntax-hightlighting)
 
 ## Load .md from AvaloniaResource
 
