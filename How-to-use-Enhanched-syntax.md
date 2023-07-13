@@ -7,15 +7,18 @@ Below table shows each idioms.
 ### Example
 
 ```txt
-|Name          |Type       |Format                      |
-|--------------|-----------|----------------------------|
-|italic        |Standard   | *italic*                   |
-|bold          |Standard   | **bold**                   |
-|bold-italic   |Standard   | ***bold-italic***          |
-|strikethrough |Standard   | ~~strikethrough~~          |
-|underline     |Proprietary| __underline__              |
-|color-text(1) |Proprietary| %{color:red}colortext%     |
-|color-text(2) |Proprietary| %{color:#00FF00}colortext% |
+Name           |Type       |Format                      
+---------------|-----------|----------------------------
+italic         |Standard   | *italic*
+bold           |Standard   | **bold**
+bold-italic    |Standard   | ***bold-italic***
+strikethrough  |Standard   | ~~strikethrough~~
+underline      |Proprietary| __underline__
+color-text(1)  |Proprietary| %{color:red}colortext%
+color-text(2)  |Proprietary| %{color:#00FF00}colortext%
+bgcolor-text(1)|Proprietary| %{background:red}colortext%
+bgcolor-text(2)|Proprietary| %{background:#FF00FF}colortext%
+color&bgcolor  |Proprietary| %{color:red; background:yellow}colortext%
 ```
 ![text_deco](img/text_deco.png)
 
@@ -155,30 +158,48 @@ some text
 This is partial support of https://talk.commonmark.org/t/generic-directives-plugins-syntax/444.
 This feature allows to expand markdown functionality with pluggable content handling.
 
-### markdown syntax
-
+### Markdown syntax
 ```md
 ::: plugin_name
 some lines
 :::
 ```
 
-### How to include one plugin.
+### How to setup
 
-```xml
-<reactiveUi:ReactiveUserControl.Resources>
-    <markdownEx:MyBlockHandler x:Key="myBlockHandler"/>
-</reactiveUi:ReactiveUserControl.Resources>
-<md:MarkdownScrollViewer>
-    <md:MarkdownScrollViewer.Engine>
-        <md:Markdown
-                ContainerBlockBlockHandler="{StaticResource myBlockHandler}"/>
-    </md:MarkdownScrollViewer.Engine>
-</md:MarkdownScrollViewer>
+**How to create a container block handler**  
+```cs
+using Markdown.Avalonia.Utils;
+class MyBlockHandler1 : IContainerBlockHandler
+{
+    public Border ProvideControl(string assetPathRoot, string blockName, string lines)
+    {
+        return new Border()
+        {
+            Child = new Button()
+            {
+                Content = $"MyBlockHandler1[{blockName}]\nlines[{lines}]"
+            }
+        };
+    }
+}
+
+class MyBlockHandler2 : IContainerBlockHandler
+{
+    public Border ProvideControl(string assetPathRoot, string blockName, string lines)
+    {
+        return new Border()
+        {
+            Child = new TextBox()
+            {
+                Text = $"MyBlockHandler2[{blockName}]\nlines[{lines}]"
+            }
+        };
+    }
+}
 ```
 
-### How to include more plugins.
-
+**How to include container block handlers**  
 ```xml
 <md:MarkdownScrollViewer>
     <md:MarkdownScrollViewer.Engine>
@@ -187,10 +208,43 @@ some lines
                 <md:ContainerSwitch>
                     <markdownEx:MyBlockHandler1 x:Key="plugin_name1"/>
                     <markdownEx:MyBlockHandler2 x:Key="plugin_name2"/>
-                    <markdownEx:MyBlockHandler3 x:Key="plugin_name3"/>
                 </md:ContainerSwitch>
             </md:Markdown.ContainerBlockHandler>
         </md:Markdown>
     </md:MarkdownScrollViewer.Engine>
+</md:MarkdownScrollViewer>
+```
+
+**demo**  
+![](img/containerblockhandler.png)
+
+
+## ChatAI mode
+
+Markdown.Avalonia has a build-in plugin for ChatGPT; `ChatAISetup`.
+
+This plugin disables some ehnaced syntax and enable code pre-rendering.
+
+![](img/code-prerender.gif)
+
+### How to setup
+
+```xml
+<!-- 
+  xmlns:md=
+    "https://github.com/whistyun/Markdown.Avalonia"
+    or
+    "https://github.com/whistyun/Markdown.Avalonia.Tight"
+
+  xmlns:mdt=
+    "https://github.com/whistyun/Markdown.Avalonia.Tight"
+-->
+
+<md:MarkdownScrollViewer>
+  <md:MarkdownScrollViewer.Plugins>
+    <md:MdAvPlugins>
+      <mdt:ChatAISetup/>
+    </md:MdAvPlugins>
+  </md:MarkdownScrollViewer.Plugins>
 </md:MarkdownScrollViewer>
 ```
